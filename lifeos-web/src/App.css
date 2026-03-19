@@ -1,0 +1,41 @@
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  color: #e6edf3;
+}
+
+.subtitle {
+  margin-top: -0.5rem;
+  color: #9da7b3;
+}
+
+.card {
+  margin-top: 1rem;
+  border: 1px solid #2f3742;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #121821;
+}
+
+.score {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+.error {
+  margin-top: 1rem;
+  border: 1px solid #7e2b2b;
+  background: #2a1111;
+  border-radius: 10px;
+  padding: 0.8rem;
+}

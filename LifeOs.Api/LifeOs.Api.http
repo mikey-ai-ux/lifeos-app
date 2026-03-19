@@ -1,0 +1,6 @@
+@LifeOs.Api_HostAddress = http://localhost:5067
+
+GET {{LifeOs.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
